@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-19",
-  "new_this_run": 71,
+  "new_this_run": 68,
   "books": [
     {
       "id": "isbn:9781035445158",
@@ -12,6 +12,18 @@
       "isbn": "9781035445158",
       "cover": "https://books.google.com/books/content?id=AM2b0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=AM2b0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781035445158&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:AM2b0gEACAAJ",
+      "title": "The Little Guide to Aston Martin",
+      "authors": [],
+      "published_date": "2027-10-07",
+      "publisher": "Oh",
+      "isbn": "9781035445158",
+      "cover": "https://books.google.com/books/content?id=AM2b0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=AM2b0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781035445158&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -31,6 +43,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:SbuS0gEACAAJ",
+      "title": "Porsche 911: Icon",
+      "authors": [
+        "Serge. Bellu"
+      ],
+      "published_date": "2027-09-23",
+      "publisher": "",
+      "isbn": "9781035450947",
+      "cover": "https://books.google.com/books/content?id=SbuS0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=SbuS0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781035450947&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9798217249732",
       "google_id": "5bQ1EgAAQBAJ",
       "title": "Revved #2: Night Racer",
@@ -42,6 +68,20 @@
       "isbn": "9798217249732",
       "cover": "https://books.google.com/books/content?id=5bQ1EgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=5bQ1EgAAQBAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798217249732&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:5bQ1EgAAQBAJ",
+      "title": "Revved #2: Night Racer",
+      "authors": [
+        "Will Taylor"
+      ],
+      "published_date": "2027-08-31",
+      "publisher": "Penguin",
+      "isbn": "9798217249732",
+      "cover": "https://books.google.com/books/content?id=5bQ1EgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=5bQ1EgAAQBAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798217249732&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -76,6 +116,34 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:CbU1EgAAQBAJ",
+      "title": "Revved #1: Kids on the Grid",
+      "authors": [
+        "Will Taylor"
+      ],
+      "published_date": "2027-08-31",
+      "publisher": "Penguin Group",
+      "isbn": "9798217249701",
+      "cover": "https://books.google.com/books/content?id=CbU1EgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=CbU1EgAAQBAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798217249701&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:4bQ1EgAAQBAJ",
+      "title": "Revved #1: Kids on the Grid",
+      "authors": [
+        "Will Taylor"
+      ],
+      "published_date": "2027-08-31",
+      "publisher": "Penguin",
+      "isbn": "9798217249718",
+      "cover": "https://books.google.com/books/content?id=4bQ1EgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=4bQ1EgAAQBAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798217249718&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781668210253",
       "google_id": "vWee0gEACAAJ",
       "title": "Cormac's Library",
@@ -91,6 +159,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:vWee0gEACAAJ",
+      "title": "Cormac's Library",
+      "authors": [
+        "Richard Grant"
+      ],
+      "published_date": "2027-08-24",
+      "publisher": "Simon & Schuster",
+      "isbn": "9781668210253",
+      "cover": "https://books.google.com/books/content?id=vWee0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=vWee0gEACAAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781668210253&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781035453726",
       "google_id": "0EEcEgAAQBAJ",
       "title": "A Star is Born: The Little Guide to Kimi Antonelli",
@@ -102,6 +184,20 @@
       "isbn": "9781035453726",
       "cover": "https://books.google.com/books/content?id=0EEcEgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=0EEcEgAAQBAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781035453726&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:0EEcEgAAQBAJ",
+      "title": "A Star is Born: The Little Guide to Kimi Antonelli",
+      "authors": [
+        "OH"
+      ],
+      "published_date": "2027-08-05",
+      "publisher": "OH",
+      "isbn": "9781035453726",
+      "cover": "https://books.google.com/books/content?id=0EEcEgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=0EEcEgAAQBAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781035453726&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -122,6 +218,21 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:oCiO0gEACAAJ",
+      "title": "Pushing the Limits",
+      "authors": [
+        "Jörg-Thomas Födisch",
+        "Rainer Rossbach"
+      ],
+      "published_date": "2027-06-09",
+      "publisher": "",
+      "isbn": "9783819500411",
+      "cover": "https://books.google.com/books/content?id=oCiO0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=oCiO0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9783819500411&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9798217248339",
       "google_id": "3iCQ0gEACAAJ",
       "title": "What Is Formula 1 Racing?",
@@ -134,6 +245,21 @@
       "isbn": "9798217248339",
       "cover": "",
       "google_books_url": "http://books.google.ie/books?id=3iCQ0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798217248339&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:3iCQ0gEACAAJ",
+      "title": "What Is Formula 1 Racing?",
+      "authors": [
+        "Vivian Jun Kirklin",
+        "Who HQ"
+      ],
+      "published_date": "2027-06-01",
+      "publisher": "Penguin Workshop",
+      "isbn": "9798217248339",
+      "cover": "",
+      "google_books_url": "http://books.google.com/books?id=3iCQ0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798217248339&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -153,6 +279,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:rqWO0gEACAAJ",
+      "title": "Insect Inspectors: Racetrack Robbery",
+      "authors": [
+        "Tim McKeon"
+      ],
+      "published_date": "2027-05-04",
+      "publisher": "",
+      "isbn": "9780316614597",
+      "cover": "",
+      "google_books_url": "http://books.google.com/books?id=rqWO0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9780316614597&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781835986356",
       "google_id": "X1J60gEACAAJ",
       "title": "Thrive to Survive: The Unfiltered Behind-The-Scenes Story of F1's Ultimate Underdog Team",
@@ -164,6 +304,20 @@
       "isbn": "9781835986356",
       "cover": "https://books.google.com/books/content?id=X1J60gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=X1J60gEACAAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781835986356&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:X1J60gEACAAJ",
+      "title": "Thrive to Survive: The Unfiltered Behind-The-Scenes Story of F1's Ultimate Underdog Team",
+      "authors": [
+        "NATHAN. SAUNDERS"
+      ],
+      "published_date": "2027-04-29",
+      "publisher": "August Books",
+      "isbn": "9781835986356",
+      "cover": "https://books.google.com/books/content?id=X1J60gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=X1J60gEACAAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781835986356&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -183,6 +337,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:bjIP0gEACAAJ",
+      "title": "Lights Out! the Ultimate Formula 1 Guide",
+      "authors": [
+        "Scholastic"
+      ],
+      "published_date": "2027-04-06",
+      "publisher": "",
+      "isbn": "9798225104696",
+      "cover": "",
+      "google_books_url": "http://books.google.com/books?id=bjIP0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798225104696&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9780719847509",
       "google_id": "cRktEgAAQBAJ",
       "title": "Webley Air Pistols",
@@ -194,6 +362,20 @@
       "isbn": "9780719847509",
       "cover": "https://books.google.com/books/content?id=cRktEgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=cRktEgAAQBAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9780719847509&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:cRktEgAAQBAJ",
+      "title": "Webley Air Pistols",
+      "authors": [
+        "Christopher Thrale"
+      ],
+      "published_date": "2027-03-23",
+      "publisher": "The Crowood Press",
+      "isbn": "9780719847509",
+      "cover": "https://books.google.com/books/content?id=cRktEgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=cRktEgAAQBAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9780719847509&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -214,6 +396,21 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:yTUW0gEACAAJ",
+      "title": "Formula 1",
+      "authors": [
+        "Lionel Froissart",
+        "Paul Fearnley"
+      ],
+      "published_date": "2027-02-16",
+      "publisher": "Cercle d'Art",
+      "isbn": "9782702211953",
+      "cover": "https://books.google.com/books/content?id=yTUW0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=yTUW0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9782702211953&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781839554551",
       "google_id": "8Pz1EQAAQBAJ",
       "title": "Piastri Rules",
@@ -225,6 +422,20 @@
       "isbn": "9781839554551",
       "cover": "https://books.google.com/books/content?id=8Pz1EQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=8Pz1EQAAQBAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781839554551&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:8Pz1EQAAQBAJ",
+      "title": "Piastri Rules",
+      "authors": [
+        "Hannah Dolan"
+      ],
+      "published_date": "2027-01-21",
+      "publisher": "Hachette UK",
+      "isbn": "9781839554551",
+      "cover": "https://books.google.com/books/content?id=8Pz1EQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=8Pz1EQAAQBAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781839554551&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -244,6 +455,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:k0QCEgAAQBAJ",
+      "title": "The World of Formula One",
+      "authors": [
+        "Paul Stevenson"
+      ],
+      "published_date": "2027-01-01",
+      "publisher": "Hungry Tomato",
+      "isbn": "9781835698440",
+      "cover": "https://books.google.com/books/content?id=k0QCEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=k0QCEgAAQBAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781835698440&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9798337213453",
       "google_id": "wbUwEgAAQBAJ",
       "title": "Lunatic Times Two",
@@ -259,6 +484,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:wbUwEgAAQBAJ",
+      "title": "Lunatic Times Two",
+      "authors": [
+        "Sharon Sala"
+      ],
+      "published_date": "2026-12-22",
+      "publisher": "Rosetta Books",
+      "isbn": "9798337213453",
+      "cover": "https://books.google.com/books/content?id=wbUwEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=wbUwEgAAQBAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798337213453&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781834111643",
       "google_id": "q0o6EgAAQBAJ",
       "title": "Burn",
@@ -270,6 +509,20 @@
       "isbn": "9781834111643",
       "cover": "https://books.google.com/books/content?id=q0o6EgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=q0o6EgAAQBAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781834111643&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:q0o6EgAAQBAJ",
+      "title": "Burn",
+      "authors": [
+        "Tamara Lush"
+      ],
+      "published_date": "2026-12-22",
+      "publisher": "Wattpad Webtoon Studios ",
+      "isbn": "9781834111643",
+      "cover": "https://books.google.com/books/content?id=q0o6EgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=q0o6EgAAQBAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781834111643&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -349,6 +602,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:2qan0gEACAAJ",
+      "title": "Ready, Set, Roll!",
+      "authors": [
+        "Goober"
+      ],
+      "published_date": "2026-12",
+      "publisher": "",
+      "isbn": "9798908973120",
+      "cover": "",
+      "google_books_url": "http://books.google.com/books?id=2qan0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798908973120&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781036192105",
       "google_id": "dr3yEQAAQBAJ",
       "title": "Sportspeople on Titanic",
@@ -360,6 +627,20 @@
       "isbn": "9781036192105",
       "cover": "https://books.google.com/books/content?id=dr3yEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=dr3yEQAAQBAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781036192105&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:dr3yEQAAQBAJ",
+      "title": "Sportspeople on Titanic",
+      "authors": [
+        "James W Bancroft"
+      ],
+      "published_date": "2026-11-30",
+      "publisher": "Pen and Sword",
+      "isbn": "9781036192105",
+      "cover": "https://books.google.com/books/content?id=dr3yEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=dr3yEQAAQBAJ&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781036192105&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -394,6 +675,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:g40VEgAAQBAJ",
+      "title": "Speed Racer Adventures Vol. 2",
+      "authors": [
+        "Franco"
+      ],
+      "published_date": "2026-11-17",
+      "publisher": "Simon and Schuster",
+      "isbn": "9781545834381",
+      "cover": "https://books.google.com/books/content?id=g40VEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=g40VEgAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781545834381&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9798989160921",
       "google_id": "jP-d0gEACAAJ",
       "title": "Bushwhacked",
@@ -405,6 +700,20 @@
       "isbn": "9798989160921",
       "cover": "",
       "google_books_url": "http://books.google.ie/books?id=jP-d0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798989160921&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:jP-d0gEACAAJ",
+      "title": "Bushwhacked",
+      "authors": [
+        "Christopher Bartlett"
+      ],
+      "published_date": "2026-11-15",
+      "publisher": "",
+      "isbn": "9798989160921",
+      "cover": "",
+      "google_books_url": "http://books.google.com/books?id=jP-d0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798989160921&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -424,6 +733,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:DbqV0gEACAAJ",
+      "title": "Under Color of Law",
+      "authors": [
+        "F. J. Talley"
+      ],
+      "published_date": "2026-11",
+      "publisher": "F. J. Talley",
+      "isbn": "9798952964013",
+      "cover": "https://books.google.com/books/content?id=DbqV0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=DbqV0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798952964013&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781763789098",
       "google_id": "2nKe0gEACAAJ",
       "title": "Overtake",
@@ -435,6 +758,20 @@
       "isbn": "9781763789098",
       "cover": "https://books.google.com/books/content?id=2nKe0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=2nKe0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781763789098&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:2nKe0gEACAAJ",
+      "title": "Overtake",
+      "authors": [
+        "Scott Taylor"
+      ],
+      "published_date": "2026-11",
+      "publisher": "",
+      "isbn": "9781763789098",
+      "cover": "https://books.google.com/books/content?id=2nKe0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=2nKe0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781763789098&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -454,6 +791,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:NdLwEQAAQBAJ",
+      "title": "Drive",
+      "authors": [
+        "Christian Horner"
+      ],
+      "published_date": "2026-10-22",
+      "publisher": "Random House",
+      "isbn": "9781807840099",
+      "cover": "https://books.google.com/books/content?id=NdLwEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=NdLwEQAAQBAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781807840099&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9789918635184",
       "google_id": "-bOc0gEACAAJ",
       "title": "One Season, Two Champions",
@@ -465,6 +816,20 @@
       "isbn": "9789918635184",
       "cover": "https://books.google.com/books/content?id=-bOc0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=-bOc0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9789918635184&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:-bOc0gEACAAJ",
+      "title": "One Season, Two Champions",
+      "authors": [
+        "GIGI. ROMANO"
+      ],
+      "published_date": "2026-10-16",
+      "publisher": "",
+      "isbn": "9789918635184",
+      "cover": "https://books.google.com/books/content?id=-bOc0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=-bOc0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9789918635184&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -484,8 +849,21 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:k_ec0gEACAAJ",
+      "title": "The Turbo Years of Unequal Progress",
+      "authors": [
+        "GIGI. ROMANO"
+      ],
+      "published_date": "2026-10-14",
+      "publisher": "Publishdrive",
+      "isbn": "9789918635498",
+      "cover": "https://books.google.com/books/content?id=k_ec0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=k_ec0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9789918635498&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "google:G50aEgAAQBAJ",
-      "google_id": "G50aEgAAQBAJ",
       "title": "MACAO: Where East Meets West in Neon and Incense",
       "authors": [
         "Alessio Capozzi"
@@ -514,6 +892,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:M_Ge0gEACAAJ",
+      "title": "Return to the Earth's Core",
+      "authors": [
+        "D W Lee"
+      ],
+      "published_date": "2026-09-30",
+      "publisher": "Independently Published",
+      "isbn": "9798178004432",
+      "cover": "https://books.google.com/books/content?id=M_Ge0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=M_Ge0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798178004432&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9798999565839",
       "google_id": "wMkf0gEACAAJ",
       "title": "The Shattered Circle",
@@ -529,8 +921,36 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:wMkf0gEACAAJ",
+      "title": "The Shattered Circle",
+      "authors": [
+        "L. P. Brooks"
+      ],
+      "published_date": "2026-09-16",
+      "publisher": "",
+      "isbn": "9798999565839",
+      "cover": "https://books.google.com/books/content?id=wMkf0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=wMkf0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798999565839&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9780760399064",
       "google_id": "_8iDEQAAQBAJ",
+      "title": "Motorsports Mavericks",
+      "authors": [
+        "George Levy"
+      ],
+      "published_date": "2026-09-08",
+      "publisher": "Motorbooks",
+      "isbn": "9780760399064",
+      "cover": "https://books.google.com/books/content?id=_8iDEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=_8iDEQAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9780760399064&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:_8iDEQAAQBAJ",
       "title": "Motorsports Mavericks",
       "authors": [
         "George Levy"
@@ -559,8 +979,21 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:hjCF0gEACAAJ",
+      "title": "Veil of Truth",
+      "authors": [
+        "Sierra Finnie"
+      ],
+      "published_date": "2026-09-07",
+      "publisher": "Independently Published",
+      "isbn": "9798185301234",
+      "cover": "https://books.google.com/books/content?id=hjCF0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=hjCF0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798185301234&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "google:Hn0IEgAAQBAJ",
-      "google_id": "Hn0IEgAAQBAJ",
       "title": "Formula 1 Racing Cars",
       "authors": [
         "Alaine La Grande "
@@ -585,6 +1018,20 @@
       "isbn": "9798171227869",
       "cover": "https://books.google.com/books/content?id=-MeH0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=-MeH0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798171227869&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:-MeH0gEACAAJ",
+      "title": "The Gulf of America",
+      "authors": [
+        "Donald Myers"
+      ],
+      "published_date": "2026-09",
+      "publisher": "Independently Published",
+      "isbn": "9798171227869",
+      "cover": "https://books.google.com/books/content?id=-MeH0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=-MeH0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798171227869&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -619,6 +1066,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:5_n_EQAAQBAJ",
+      "title": "The Accelerated Pace of the Win9x Era",
+      "authors": [
+        "Jon Hupcej"
+      ],
+      "published_date": "2026-08-16",
+      "publisher": "Jon Hupcej",
+      "isbn": "9798234074539",
+      "cover": "https://books.google.com/books/content?id=5_n_EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=5_n_EQAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798234074539&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781645826378",
       "google_id": "AtrU0QEACAAJ",
       "title": "Elite Drivers",
@@ -630,6 +1091,20 @@
       "isbn": "9781645826378",
       "cover": "https://books.google.com/books/content?id=AtrU0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=AtrU0QEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781645826378&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:AtrU0QEACAAJ",
+      "title": "Elite Drivers",
+      "authors": [
+        "Aidan Whitcomb"
+      ],
+      "published_date": "2026-07-15",
+      "publisher": "Top Rank",
+      "isbn": "9781645826378",
+      "cover": "https://books.google.com/books/content?id=AtrU0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=AtrU0QEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781645826378&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -664,6 +1139,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:ehoV0gEACAAJ",
+      "title": "Motorsport's Banned Machines",
+      "authors": [
+        "Etienne Psaila"
+      ],
+      "published_date": "2026-06-02",
+      "publisher": "Publishdrive",
+      "isbn": "9798901946824",
+      "cover": "https://books.google.com/books/content?id=ehoV0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=ehoV0gEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798901946824&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9798901946763",
       "google_id": "xP8S0gEACAAJ",
       "title": "The Group C Years",
@@ -675,6 +1164,20 @@
       "isbn": "9798901946763",
       "cover": "https://books.google.com/books/content?id=xP8S0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=xP8S0gEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798901946763&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:xP8S0gEACAAJ",
+      "title": "The Group C Years",
+      "authors": [
+        "Etienne Psaila"
+      ],
+      "published_date": "2026-06",
+      "publisher": "Publishdrive",
+      "isbn": "9798901946763",
+      "cover": "https://books.google.com/books/content?id=xP8S0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=xP8S0gEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798901946763&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -694,6 +1197,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:Ed9dEQAAQBAJ",
+      "title": "The Story of Bentley",
+      "authors": [
+        "Stuart Codling"
+      ],
+      "published_date": "2026-04-16",
+      "publisher": "Welbeck",
+      "isbn": "9781035435043",
+      "cover": "https://books.google.com/books/content?id=Ed9dEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=Ed9dEQAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781035435043&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9782702211472",
       "google_id": "nczc0QEACAAJ",
       "title": "Car Racing 1972",
@@ -705,6 +1222,20 @@
       "isbn": "9782702211472",
       "cover": "https://books.google.com/books/content?id=nczc0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=nczc0QEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9782702211472&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:nczc0QEACAAJ",
+      "title": "Car Racing 1972",
+      "authors": [
+        "Alain Pernot"
+      ],
+      "published_date": "2026-04-14",
+      "publisher": "Cercle d'Art",
+      "isbn": "9782702211472",
+      "cover": "https://books.google.com/books/content?id=nczc0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=nczc0QEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9782702211472&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -724,6 +1255,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:fzjL0QEACAAJ",
+      "title": "The Year the Stopwatch Blinked",
+      "authors": [
+        "Etienne Psaila"
+      ],
+      "published_date": "2025-12-30",
+      "publisher": "",
+      "isbn": "9781970852639",
+      "cover": "https://books.google.com/books/content?id=fzjL0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=fzjL0QEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781970852639&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9798901945216",
       "google_id": "UI3A0QEACAAJ",
       "title": "Chasing Midnight",
@@ -739,8 +1284,36 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:UI3A0QEACAAJ",
+      "title": "Chasing Midnight",
+      "authors": [
+        "Etienne Psaila"
+      ],
+      "published_date": "2025-11-23",
+      "publisher": "",
+      "isbn": "9798901945216",
+      "cover": "https://books.google.com/books/content?id=UI3A0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=UI3A0QEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798901945216&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9789877353846",
       "google_id": "xciPEQAAQBAJ",
+      "title": "Soy Franco",
+      "authors": [
+        "Franco Colapinto"
+      ],
+      "published_date": "2025-11-01",
+      "publisher": "AGUILAR",
+      "isbn": "9789877353846",
+      "cover": "https://books.google.com/books/content?id=xciPEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=xciPEQAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9789877353846&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:xciPEQAAQBAJ",
       "title": "Soy Franco",
       "authors": [
         "Franco Colapinto"
@@ -769,8 +1342,38 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:bnl_0QEACAAJ",
+      "title": "How A Peugeot 9X8 Hypercar Works",
+      "authors": [
+        "EMAS. OYAKS"
+      ],
+      "published_date": "2025-07-22",
+      "publisher": "Independently Published",
+      "isbn": "9798293640942",
+      "cover": "https://books.google.com/books/content?id=bnl_0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=bnl_0QEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798293640942&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9780760394434",
       "google_id": "MP5BEQAAQBAJ",
+      "title": "Formula 1 75 Years",
+      "authors": [
+        "Stuart Codling",
+        "James Roberts",
+        "James Mann"
+      ],
+      "published_date": "2025-05-13",
+      "publisher": "Motorbooks International",
+      "isbn": "9780760394434",
+      "cover": "https://books.google.com/books/content?id=MP5BEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=MP5BEQAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9780760394434&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:MP5BEQAAQBAJ",
       "title": "Formula 1 75 Years",
       "authors": [
         "Stuart Codling",
@@ -801,6 +1404,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:pT1V0QEACAAJ",
+      "title": "Victory Lane Chronicles",
+      "authors": [
+        "Etienne Psaila"
+      ],
+      "published_date": "2025-05",
+      "publisher": "",
+      "isbn": "9781923484474",
+      "cover": "https://books.google.com/books/content?id=pT1V0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=pT1V0QEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781923484474&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9788879119870",
       "google_id": "nCGb0QEACAAJ",
       "title": "Le sport-prototipo. Dal Mondiale Marche al WEC",
@@ -812,6 +1429,20 @@
       "isbn": "9788879119870",
       "cover": "https://books.google.com/books/content?id=nCGb0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=nCGb0QEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9788879119870&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:nCGb0QEACAAJ",
+      "title": "Le sport-prototipo. Dal Mondiale Marche al WEC",
+      "authors": [
+        "Massimo Campi"
+      ],
+      "published_date": "2025",
+      "publisher": "",
+      "isbn": "9788879119870",
+      "cover": "https://books.google.com/books/content?id=nCGb0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=nCGb0QEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9788879119870&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -831,8 +1462,38 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:I0fk0AEACAAJ",
+      "title": "Chronicles of Rivalry",
+      "authors": [
+        "Etienne Psaila"
+      ],
+      "published_date": "2024-09-12",
+      "publisher": "",
+      "isbn": "9789918625550",
+      "cover": "https://books.google.com/books/content?id=I0fk0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=I0fk0AEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9789918625550&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9783031228254",
       "google_id": "D23EEAAAQBAJ",
+      "title": "The History and Politics of Motor Racing",
+      "authors": [
+        "Damion Sturm",
+        "Stephen Wagg",
+        "David L. Andrews"
+      ],
+      "published_date": "2023-06-09",
+      "publisher": "Springer Nature",
+      "isbn": "9783031228254",
+      "cover": "https://books.google.com/books/content?id=D23EEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=D23EEAAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9783031228254&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:D23EEAAAQBAJ",
       "title": "The History and Politics of Motor Racing",
       "authors": [
         "Damion Sturm",
@@ -863,6 +1524,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:adS4EAAAQBAJ",
+      "title": "The N64 Encyclopedia",
+      "authors": [
+        "Chris Scullion"
+      ],
+      "published_date": "2022-12-29",
+      "publisher": "White Owl",
+      "isbn": "9781526772190",
+      "cover": "https://books.google.com/books/content?id=adS4EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=adS4EAAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781526772190&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781787117877",
       "google_id": "TbfBzgEACAAJ",
       "title": "A Race with Infamy",
@@ -878,8 +1553,36 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:TbfBzgEACAAJ",
+      "title": "A Race with Infamy",
+      "authors": [
+        "Jack Barlow"
+      ],
+      "published_date": "2022-05-16",
+      "publisher": "Veloce Publishing",
+      "isbn": "9781787117877",
+      "cover": "https://books.google.com/books/content?id=TbfBzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=TbfBzgEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781787117877&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9788419238900",
       "google_id": "StdgEAAAQBAJ",
+      "title": "LA CARRERA",
+      "authors": [
+        "Ander Lujambio Markuerkiaga"
+      ],
+      "published_date": "2022-02-04",
+      "publisher": "Punto Rojo Libros",
+      "isbn": "9788419238900",
+      "cover": "https://books.google.com/books/content?id=StdgEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=StdgEAAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9788419238900&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:StdgEAAAQBAJ",
       "title": "LA CARRERA",
       "authors": [
         "Ander Lujambio Markuerkiaga"
@@ -908,8 +1611,36 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:MhTqzgEACAAJ",
+      "title": "The Story of Porsche",
+      "authors": [
+        "Luke Smith"
+      ],
+      "published_date": "2022",
+      "publisher": "Welbeck",
+      "isbn": "9781802792911",
+      "cover": "https://books.google.com/books/content?id=MhTqzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=MhTqzgEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781802792911&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781787118225",
       "google_id": "jNUjEQAAQBAJ",
+      "title": "Formula 1: The Knowledge",
+      "authors": [
+        "David Hayhoe"
+      ],
+      "published_date": "2021-12-06",
+      "publisher": "David & Charles",
+      "isbn": "9781787118225",
+      "cover": "https://books.google.com/books/content?id=jNUjEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=jNUjEQAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781787118225&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:jNUjEQAAQBAJ",
       "title": "Formula 1: The Knowledge",
       "authors": [
         "David Hayhoe"
@@ -938,6 +1669,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:co69zQEACAAJ",
+      "title": "Old Number Seven",
+      "authors": [
+        "Peter Grimsdale"
+      ],
+      "published_date": "2021",
+      "publisher": "",
+      "isbn": "9781471198267",
+      "cover": "https://books.google.com/books/content?id=co69zQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=co69zQEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781471198267&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781787115798",
       "google_id": "duBizQEACAAJ",
       "title": "BMW M3 and M4",
@@ -953,8 +1698,36 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:duBizQEACAAJ",
+      "title": "BMW M3 and M4",
+      "authors": [
+        "Graham Robson"
+      ],
+      "published_date": "2020-10-06",
+      "publisher": "Veloce Publishing",
+      "isbn": "9781787115798",
+      "cover": "https://books.google.com/books/content?id=duBizQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=duBizQEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781787115798&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781787117112",
       "google_id": "DdIjEQAAQBAJ",
+      "title": "Formula One",
+      "authors": [
+        "Brian Harvey"
+      ],
+      "published_date": "2020-02-12",
+      "publisher": "David & Charles",
+      "isbn": "9781787117112",
+      "cover": "https://books.google.com/books/content?id=DdIjEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=DdIjEQAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781787117112&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:DdIjEQAAQBAJ",
       "title": "Formula One",
       "authors": [
         "Brian Harvey"
@@ -983,6 +1756,48 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:wSS1DwAAQBAJ",
+      "title": "Superfast Formula 1 Racing",
+      "authors": [
+        "Dustin Albino"
+      ],
+      "published_date": "2020-01-01",
+      "publisher": "Lerner Publications TM",
+      "isbn": "9781541577220",
+      "cover": "https://books.google.com/books/content?id=wSS1DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=wSS1DwAAQBAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781541577220&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:hH_ADwAAQBAJ",
+      "title": "Superfast Formula 1 Racing",
+      "authors": [
+        "Dustin Albino"
+      ],
+      "published_date": "2020-01-01",
+      "publisher": "Millbrook Press",
+      "isbn": "9781541592780",
+      "cover": "https://books.google.com/books/content?id=hH_ADwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=hH_ADwAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781541592780&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:_mJkEQAAQBAJ",
+      "title": "Superfast Formula 1 Racing",
+      "authors": [
+        "Dustin Albino"
+      ],
+      "published_date": "2020-01-01",
+      "publisher": "Lerner Publications TM",
+      "isbn": "9781541587366",
+      "cover": "https://books.google.com/books/content?id=_mJkEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=_mJkEQAAQBAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781541587366&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781787115231",
       "google_id": "wigcxAEACAAJ",
       "title": "Motor Racing - Reflections of a Lost Era",
@@ -998,6 +1813,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:wigcxAEACAAJ",
+      "title": "Motor Racing - Reflections of a Lost Era",
+      "authors": [
+        "Anthony Carter"
+      ],
+      "published_date": "2019-09-24",
+      "publisher": "Veloce Publishing",
+      "isbn": "9781787115231",
+      "cover": "https://books.google.com/books/content?id=wigcxAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=wigcxAEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781787115231&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781786036292",
       "google_id": "iWOUDwAAQBAJ",
       "title": "Fast Forward",
@@ -1009,6 +1838,20 @@
       "isbn": "9781786036292",
       "cover": "https://books.google.com/books/content?id=iWOUDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=iWOUDwAAQBAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781786036292&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:iWOUDwAAQBAJ",
+      "title": "Fast Forward",
+      "authors": [
+        "Adam Skinner"
+      ],
+      "published_date": "2019-05-07",
+      "publisher": "Wide Eyed Editions",
+      "isbn": "9781786036292",
+      "cover": "https://books.google.com/books/content?id=iWOUDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=iWOUDwAAQBAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781786036292&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -1058,6 +1901,74 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:lA5iDwAAQBAJ",
+      "title": "Racing Soap Box Derby Stock Cars",
+      "authors": [
+        "John A. Torres"
+      ],
+      "published_date": "2017-12-15",
+      "publisher": "Enslow Publishing, LLC",
+      "isbn": "9780766092709",
+      "cover": "https://books.google.com/books/content?id=lA5iDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=lA5iDwAAQBAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9780766092709&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:8g5iDwAAQBAJ",
+      "title": "Racing Soap Box Derby Stock Cars",
+      "authors": [
+        "John A. Torres"
+      ],
+      "published_date": "2017-12-15",
+      "publisher": "Enslow Publishing, LLC",
+      "isbn": "9780766094208",
+      "cover": "https://books.google.com/books/content?id=8g5iDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=8g5iDwAAQBAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9780766094208&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:dAFfDwAAQBAJ",
+      "title": "Racing Soap Box Derby Stock Cars",
+      "authors": [
+        "John A. Torres"
+      ],
+      "published_date": "2017-12-15",
+      "publisher": "Enslow Publishing, LLC",
+      "isbn": "9780766093263",
+      "cover": "https://books.google.com/books/content?id=dAFfDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=dAFfDwAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9780766093263&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:iiCeZuftCS8C",
+      "title": "Tempo",
+      "authors": [],
+      "published_date": "2016",
+      "publisher": "",
+      "isbn": "",
+      "cover": "https://books.google.com/books/content?id=iiCeZuftCS8C&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=iiCeZuftCS8C&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=Tempo+&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:d6QjBgAAQBAJ",
+      "title": "Formula 1 Racing",
+      "authors": [
+        "Paul Challen"
+      ],
+      "published_date": "2014-12-15",
+      "publisher": "The Rosen Publishing Group, Inc",
+      "isbn": "9781499401523",
+      "cover": "https://books.google.com/books/content?id=d6QjBgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=d6QjBgAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781499401523&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "isbn:9781625210463",
       "google_id": "HZt6AAAAQBAJ",
       "title": "Auto Racing",
@@ -1070,6 +1981,44 @@
       "cover": "https://books.google.com/books/content?id=HZt6AAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
       "google_books_url": "http://books.google.ie/books?id=HZt6AAAAQBAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781625210463&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:HZt6AAAAQBAJ",
+      "title": "Auto Racing",
+      "authors": [
+        "n/a"
+      ],
+      "published_date": "2013-03-01",
+      "publisher": "Capstone",
+      "isbn": "9781625210463",
+      "cover": "https://books.google.com/books/content?id=HZt6AAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=HZt6AAAAQBAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781625210463&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:BIlYAAAAYAAJ",
+      "title": "Game Informer Magazine",
+      "authors": [],
+      "published_date": "2007",
+      "publisher": "",
+      "isbn": "",
+      "cover": "https://books.google.com/books/content?id=BIlYAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=BIlYAAAAYAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=Game+Informer+Magazine+&i=stripbooks",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:SzZWAAAAMAAJ",
+      "title": "Road and Track",
+      "authors": [],
+      "published_date": "2002",
+      "publisher": "",
+      "isbn": "",
+      "cover": "https://books.google.com/books/content?id=SzZWAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=SzZWAAAAMAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=Road+and+Track+&i=stripbooks",
       "first_seen": "2026-12-19"
     }
   ]
