@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19",
-  "new_this_run": 68,
+  "updated": "2026-12-21",
+  "new_this_run": 3,
   "books": [
     {
       "id": "isbn:9781035445158",
@@ -378,6 +378,20 @@
       "google_books_url": "http://books.google.com/books?id=cRktEgAAQBAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9780719847509&i=stripbooks",
       "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:GPLz0QEACAAJ",
+      "title": "Virtual Speeder1_racer",
+      "authors": [
+        "Chris Bradford"
+      ],
+      "published_date": "2027-03-11",
+      "publisher": "Barrington Stoke",
+      "isbn": "9780008800062",
+      "cover": "https://books.google.com/books/content?id=GPLz0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=GPLz0QEACAAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9780008800062&i=stripbooks",
+      "first_seen": "2026-12-21"
     },
     {
       "id": "isbn:9782702211953",
@@ -834,6 +848,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:KNmY0gEACAAJ",
+      "title": "A Season That Rewrote the Order",
+      "authors": [
+        "GIGI. ROMANO"
+      ],
+      "published_date": "2026-10-16",
+      "publisher": "",
+      "isbn": "9789918635153",
+      "cover": "https://books.google.com/books/content?id=KNmY0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=KNmY0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9789918635153&i=stripbooks",
+      "first_seen": "2026-12-21"
+    },
+    {
       "id": "isbn:9789918635498",
       "google_id": "k_ec0gEACAAJ",
       "title": "The Turbo Years of Unequal Progress",
@@ -875,6 +903,20 @@
       "google_books_url": "https://play.google.com/store/books/details?id=G50aEgAAQBAJ&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=MACAO%3A+Where+East+Meets+West+in+Neon+and+Incense+Alessio+Capozzi&i=stripbooks",
       "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:AU3iEQAAQBAJ",
+      "title": "The Cheer Reader",
+      "authors": [
+        "Natalie G. Adams"
+      ],
+      "published_date": "2026-10-06",
+      "publisher": "University of Texas Press",
+      "isbn": "9781477334591",
+      "cover": "https://books.google.com/books/content?id=AU3iEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=AU3iEQAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781477334591&i=stripbooks",
+      "first_seen": "2026-12-21"
     },
     {
       "id": "isbn:9798178004432",
