@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "new_this_run": 3,
+  "updated": "2026-12-28",
+  "new_this_run": 12,
   "books": [
     {
       "id": "isbn:9781035445158",
@@ -507,7 +507,7 @@
       "publisher": "Rosetta Books",
       "isbn": "9798337213453",
       "cover": "https://books.google.com/books/content?id=wbUwEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
-      "google_books_url": "http://books.google.com/books?id=wbUwEgAAQBAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=wbUwEgAAQBAJ&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798337213453&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -542,7 +542,6 @@
     },
     {
       "id": "google:in1BEgAAQBAJ",
-      "google_id": "in1BEgAAQBAJ",
       "title": "British Sporting History Amazing Facts About Famous Athletes and Championships",
       "authors": [
         "ADEOLU ADEDIGBA"
@@ -569,6 +568,20 @@
       "google_books_url": "http://books.google.ie/books?id=hsc5EgAAQBAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9783696943387&i=stripbooks",
       "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:hsc5EgAAQBAJ",
+      "title": "Flat Out",
+      "authors": [
+        "Annika Obmascher"
+      ],
+      "published_date": "2026-12-06",
+      "publisher": "BoD – Books on Demand",
+      "isbn": "9783696943387",
+      "cover": "https://books.google.com/books/content?id=hsc5EgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=hsc5EgAAQBAJ&dq=formula+1+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9783696943387&i=stripbooks",
+      "first_seen": "2026-12-28"
     },
     {
       "id": "google:uUk4EgAAQBAJ",
@@ -891,6 +904,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:jdOb0gEACAAJ",
+      "title": "The Simplest Car Could Still Win",
+      "authors": [
+        "GIGI. ROMANO"
+      ],
+      "published_date": "2026-10-14",
+      "publisher": "",
+      "isbn": "9789918635450",
+      "cover": "https://books.google.com/books/content?id=jdOb0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=jdOb0gEACAAJ&dq=motor+racing+history&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9789918635450&i=stripbooks",
+      "first_seen": "2026-12-28"
+    },
+    {
       "id": "google:G50aEgAAQBAJ",
       "title": "MACAO: Where East Meets West in Neon and Incense",
       "authors": [
@@ -903,6 +930,20 @@
       "google_books_url": "https://play.google.com/store/books/details?id=G50aEgAAQBAJ&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=MACAO%3A+Where+East+Meets+West+in+Neon+and+Incense+Alessio+Capozzi&i=stripbooks",
       "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:ar2PEQAAQBAJ",
+      "title": "The Story of Jaguar",
+      "authors": [
+        "Peter Tomalin"
+      ],
+      "published_date": "2026-10-08",
+      "publisher": "Welbeck",
+      "isbn": "9781035435081",
+      "cover": "https://books.google.com/books/content?id=ar2PEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=ar2PEQAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781035435081&i=stripbooks",
+      "first_seen": "2026-12-28"
     },
     {
       "id": "google:AU3iEQAAQBAJ",
@@ -1093,6 +1134,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:KVqC0gEACAAJ",
+      "title": "Rude & Forbidden Encounters",
+      "authors": [
+        "Wayne Laugesen"
+      ],
+      "published_date": "2026-09",
+      "publisher": "Independently Published",
+      "isbn": "9798171110697",
+      "cover": "https://books.google.com/books/content?id=KVqC0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=KVqC0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798171110697&i=stripbooks",
+      "first_seen": "2026-12-28"
+    },
+    {
       "id": "isbn:9798234074539",
       "google_id": "5_n_EQAAQBAJ",
       "title": "The Accelerated Pace of the Win9x Era",
@@ -1166,6 +1221,50 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:nUci0gEACAAJ",
+      "title": "The South Spy",
+      "authors": [
+        "S. W. O'Connell"
+      ],
+      "published_date": "2026-07",
+      "publisher": "",
+      "isbn": "9798986393643",
+      "cover": "https://books.google.com/books/content?id=nUci0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=nUci0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798986393643&i=stripbooks",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "google:vB7k0QEACAAJ",
+      "title": "The Immortals of Australian Sport Box Set",
+      "authors": [
+        "Darryl Flack",
+        "Lucas Radbourne",
+        "Liam Hauser"
+      ],
+      "published_date": "2026-06-30",
+      "publisher": "Gelding Street Press",
+      "isbn": "9781922468604",
+      "cover": "https://books.google.com/books/content?id=vB7k0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=vB7k0QEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781922468604&i=stripbooks",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "google:E2IW0gEACAAJ",
+      "title": "The Rise of a New Super Power",
+      "authors": [
+        "Paul Mbiydzela"
+      ],
+      "published_date": "2026-06-03",
+      "publisher": "",
+      "isbn": "9798868533952",
+      "cover": "https://books.google.com/books/content?id=E2IW0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=E2IW0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798868533952&i=stripbooks",
+      "first_seen": "2026-12-28"
+    },
+    {
       "id": "isbn:9798901946824",
       "google_id": "ehoV0gEACAAJ",
       "title": "Motorsport's Banned Machines",
@@ -1190,7 +1289,7 @@
       "publisher": "Publishdrive",
       "isbn": "9798901946824",
       "cover": "https://books.google.com/books/content?id=ehoV0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
-      "google_books_url": "http://books.google.com/books?id=ehoV0gEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=ehoV0gEACAAJ&dq=rally+racing&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798901946824&i=stripbooks",
       "first_seen": "2026-12-19"
     },
@@ -1222,6 +1321,20 @@
       "google_books_url": "http://books.google.com/books?id=xP8S0gEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798901946763&i=stripbooks",
       "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:HzLTEQAAQBAJ",
+      "title": "Forza Horizon 6 Game Guide",
+      "authors": [
+        "Audrey J. Hunt"
+      ],
+      "published_date": "2026-04-23",
+      "publisher": "ALIU SAHEED",
+      "isbn": "",
+      "cover": "https://books.google.com/books/content?id=HzLTEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=HzLTEQAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=Forza+Horizon+6+Game+Guide+Audrey+J.+Hunt&i=stripbooks",
+      "first_seen": "2026-12-28"
     },
     {
       "id": "isbn:9781035435043",
@@ -1898,6 +2011,20 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:iH8ezgEACAAJ",
+      "title": "Dan Gurney",
+      "authors": [
+        "Phil Louis Henny"
+      ],
+      "published_date": "2019-03-06",
+      "publisher": "",
+      "isbn": "9798671474480",
+      "cover": "https://books.google.com/books/content?id=iH8ezgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=iH8ezgEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9798671474480&i=stripbooks",
+      "first_seen": "2026-12-28"
+    },
+    {
       "id": "isbn:9780766092709",
       "google_id": "lA5iDwAAQBAJ",
       "title": "Racing Soap Box Derby Stock Cars",
@@ -1985,6 +2112,22 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "google:xXKhDgAAQBAJ",
+      "title": "17. Internationales Stuttgarter Symposium",
+      "authors": [
+        "Michael Bargende",
+        "Hans-Christian Reuss",
+        "Jochen Wiedemann"
+      ],
+      "published_date": "2017-04-06",
+      "publisher": "Springer-Verlag",
+      "isbn": "9783658169886",
+      "cover": "https://books.google.com/books/content?id=xXKhDgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "google_books_url": "https://play.google.com/store/books/details?id=xXKhDgAAQBAJ&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9783658169886&i=stripbooks",
+      "first_seen": "2026-12-28"
+    },
+    {
       "id": "google:iiCeZuftCS8C",
       "title": "Tempo",
       "authors": [],
@@ -2009,6 +2152,34 @@
       "google_books_url": "https://play.google.com/store/books/details?id=d6QjBgAAQBAJ&source=gbs_api",
       "amazon_uk_url": "https://www.amazon.co.uk/s?k=9781499401523&i=stripbooks",
       "first_seen": "2026-12-19"
+    },
+    {
+      "id": "google:axNGwwEACAAJ",
+      "title": "Art of the Le Mans Race Car",
+      "authors": [
+        "Stuart Codling"
+      ],
+      "published_date": "2013-12-15",
+      "publisher": "Motorbooks",
+      "isbn": "9780760344378",
+      "cover": "https://books.google.com/books/content?id=axNGwwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=axNGwwEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9780760344378&i=stripbooks",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "google:M2yxvQEACAAJ",
+      "title": "Art of the Le Mans Race Car",
+      "authors": [
+        "Stuart Codling"
+      ],
+      "published_date": "2013-12-15",
+      "publisher": "Motorbooks International",
+      "isbn": "9780760344378",
+      "cover": "https://books.google.com/books/content?id=M2yxvQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "google_books_url": "http://books.google.com/books?id=M2yxvQEACAAJ&dq=le+mans+motorsport&hl=&as_pt=BOOKS&source=gbs_api",
+      "amazon_uk_url": "https://www.amazon.co.uk/s?k=9780760344378&i=stripbooks",
+      "first_seen": "2026-12-28"
     },
     {
       "id": "isbn:9781625210463",
